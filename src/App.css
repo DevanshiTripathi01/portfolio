@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: #f8fafc;
+  color: #111827;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* Sections */
+section {
+  margin-bottom: 50px;
+}
+
+/* Headings */
+h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 22px;
+  border-left: 4px solid #a78bfa;
+  padding-left: 12px;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 18px;
+  border-radius: 14px;
+  margin-top: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-4px);
+  transition: 0.2s ease;
+}
+
+/* Text */
+p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  color: #7c3aed;
+  text-decoration: none;
+}
